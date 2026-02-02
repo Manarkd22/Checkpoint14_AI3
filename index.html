@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+
+    <meta charset="UTF-8">
+    <!-- Règle l’affichage sur mobile (responsive) -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carte de Prix</title>
+    <!-- Lien vers le fichier CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="pricing-container" class="pricing-container"></div>
+
+    <!-- Fichier JS contenant la fonction Card -->
+    <script src="card.js"></script>
+
+    <script>
+        // Récupère le conteneur principal
+        const container = document.getElementById('pricing-container');
+
+        // Ajoute une carte "Basique" dans le conteneur
+        container.appendChild(
+          Card('Basique', '9€', ['5 projets', '10 GB stockage', 'Support email'])
+        );
+
+        // Ajoute une carte "Pro"
+        container.appendChild(
+          Card('Pro', '29€', ['Projets illimités', '100 GB stockage', 'Support prioritaire', 'API accès'])
+        );
+
+        // Ajoute une carte "Enterprise"
+        container.appendChild(
+          Card('Enterprise', '99€', ['Tout Pro', 'Stockage illimité', 'Support 24/7', 'SLA garanti'])
+        );
+    </script>
+
+</body>
+</html>

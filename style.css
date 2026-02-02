@@ -1,0 +1,67 @@
+/* Styles pour les cartes de prix - Erreurs corrigées */
+
+.pricing-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+    justify-content: center;
+    padding: 2rem;
+    font-family: system-ui, -apple-system, sans-serif;
+}
+
+.price-card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 12px;
+    padding: 2rem;
+    min-width: 280px;
+    max-width: 320px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.07);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.price-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.12);
+}
+
+.price-card .card-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin: 0 0 1rem;
+    color: #1a1a1a;
+}
+
+.price-card .card-price {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #2563eb;
+    margin: 0 0 1.5rem;
+}
+
+.price-card .card-features {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.price-card .card-features li {
+    padding: 0.5rem 0;
+    padding-left: 1.5rem;
+    position: relative;
+    color: #4b5563;
+    border-bottom: 1px solid #f3f4f6;
+}
+
+.price-card .card-features li:last-child {
+    border-bottom: none;
+}
+
+/* Icône check avant chaque feature */
+.price-card .card-features li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: #22c55e;
+    font-weight: bold;
+}
